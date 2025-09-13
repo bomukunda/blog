@@ -1,0 +1,19 @@
+img{
+    height: 300px;
+    width: 250px;
+
+}
+body{
+    background-image: url("https://images.pexels.com/photos/33136470/pexels-photo-33136470/free-photo-of-flat-lay-of-pink-stationery-with-blank-screen-tablet.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2")
+}
+body header{
+    text-align: center;
+    border: 2px 2px 2px grey;   
+    box-shadow: ;
+}
+
+    
+
+
+
+
